@@ -17,10 +17,9 @@
 - Concurrent Programming
     - Thread
 
-## Java Clean Code
-- Unit Testing & TDD
+## Java Advanced (Clean Code Principle)
+- Testing & TDD
 - Clean Code & Refactoring
 - Design Patterns
 
-## Java Advanced
-- 
+## Java Expert (Clean Code Review)
